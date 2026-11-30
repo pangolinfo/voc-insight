@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "pangolinfo-voc": {
+      "serverUrl": "https://voc.pangolinfo.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_PANGOLINFO_API_KEY>"
+      }
+    },
+    "pangolinfo": {
+      "serverUrl": "https://mcp.pangolinfo.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_PANGOLINFO_API_KEY>"
+      }
+    }
+  }
+}

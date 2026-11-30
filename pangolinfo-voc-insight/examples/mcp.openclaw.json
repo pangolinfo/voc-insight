@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pangolinfo-voc": {
+      "endpoint": "https://voc.pangolinfo.com/mcp",
+      "apiKey": "<YOUR_PANGOLINFO_API_KEY>"
+    },
+    "pangolinfo": {
+      "endpoint": "https://mcp.pangolinfo.com/mcp",
+      "apiKey": "<YOUR_PANGOLINFO_API_KEY>"
+    }
+  }
+}
