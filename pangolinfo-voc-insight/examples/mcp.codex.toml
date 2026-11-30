@@ -1,0 +1,11 @@
+[mcp_servers.pangolinfo-voc]
+url = "https://voc.pangolinfo.com/mcp"
+
+[mcp_servers.pangolinfo-voc.headers]
+Authorization = "Bearer <YOUR_PANGOLINFO_API_KEY>"
+
+[mcp_servers.pangolinfo]
+url = "https://mcp.pangolinfo.com/mcp"
+
+[mcp_servers.pangolinfo.headers]
+Authorization = "Bearer <YOUR_PANGOLINFO_API_KEY>"
