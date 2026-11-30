@@ -1,3 +1,5 @@
+English | [简体中文](README.zh-CN.md)
+
 # Pangolinfo VOC Insight Skill
 
 **What is Pangolinfo VOC Insight? Is it a language, a tool, or an API?**
@@ -120,7 +122,7 @@ The GitHub repository is `pangolinfo/voc-insight`. The skill directory you insta
 
 ### Paste this to your AI assistant
 
-Don't unzip anything yourself. Paste one of the blocks below to the agent you already use (Claude Code, Cursor, Cline, and other clients that load Agent Skills).
+Don't unzip anything yourself. Paste the block below to the agent you already use (Claude Code, Cursor, Cline, and other clients that load Agent Skills).
 
 > **English**
 >
@@ -131,14 +133,7 @@ Don't unzip anything yourself. Paste one of the blocks below to the agent you al
 > 4. This skill calls hosted MCP servers — confirm that VOC Insight MCP (`https://voc.pangolinfo.com/mcp`) is connected, and that Pangolinfo MCP (`https://mcp.pangolinfo.com/mcp`) is also connected if I will ask for Walmart / TikTok Shop / other marketplace reviews. I need a Pangolinfo Permanent API Key (get one at https://www.pangolinfo.com / https://tool.pangolinfo.com/).
 > 5. When done, confirm the installed folder is named `pangolinfo-voc-insight` and contains `SKILL.md`.
 
-> **中文**
->
-> 请帮我安装 Pangolinfo VOC Insight skill：
-> 1. 下载这个压缩包：`https://github.com/pangolinfo/voc-insight/archive/refs/heads/main.zip`
-> 2. 解压 —— `voc-insight-main/` 里有一个名为 `pangolinfo-voc-insight` 的 skill 文件夹，内含 `SKILL.md` 以及 `references/`、`examples/`。
-> 3. 把这个 `pangolinfo-voc-insight` 文件夹复制到**你所在客户端**加载 skills 的目录（Claude Code 是 `~/.claude/skills/`；Cursor 是 `~/.cursor/skills/` 或 `~/.agents/skills/`）。跳过仓库根目录的 `README.md`、`LICENSE`、`AGENTS.md`、`.gitignore`。
-> 4. 这个 skill 会调用托管 MCP：确认已连接 VOC Insight MCP（`https://voc.pangolinfo.com/mcp`）；如果我还要采集 Walmart / TikTok Shop 等电商评论，再连接 Pangolinfo MCP（`https://mcp.pangolinfo.com/mcp`）。我需要一把 Pangolinfo Permanent API Key（到 https://www.pangolinfo.com / https://tool.pangolinfo.com/ 获取）。
-> 5. 装完后确认安装目录名为 `pangolinfo-voc-insight`，并且里面有 `SKILL.md`。
+**中文：** 完整安装说明见 [README.zh-CN.md](README.zh-CN.md#安装此-skill)。
 
 ### Command-line options
 
