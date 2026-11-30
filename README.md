@@ -2,6 +2,8 @@ English | [简体中文](README.zh-CN.md)
 
 # Pangolinfo VOC Insight Skill
 
+![VOC Insight covers social listening and marketplace review platforms](assets/readme-banner-en.png)
+
 **What is Pangolinfo VOC Insight? Is it a language, a tool, or an API?**
 
 It is an [Agent Skill](https://agentskills.io/specification) — a workflow guide that teaches an AI agent *when* and *in what order* to call existing Pangolinfo services. It is not a new programming language, not a local scraper, and not a replacement for the MCP servers.
