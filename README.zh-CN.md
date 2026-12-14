@@ -2,6 +2,8 @@
 
 # Pangolinfo VOC Insight Skill
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/pangolinfo-voc-insight-2vkjx2?v=c83ab0c8c04adc519f41dd1059cb81df)](https://m8ven.ai/mcp/pangolinfo-voc-insight-2vkjx2?s=readme)
+
 ![VOC Insight 覆盖的社交聆听与电商评论平台](assets/readme-banner-zh.png)
 
 **什么是 Pangolinfo VOC Insight？它是一种语言、一个工具，还是一个 API？**

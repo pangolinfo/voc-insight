@@ -2,6 +2,8 @@ English | [简体中文](README.zh-CN.md)
 
 # Pangolinfo VOC Insight Skill
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/pangolinfo-voc-insight-2vkjx2?v=c83ab0c8c04adc519f41dd1059cb81df)](https://m8ven.ai/mcp/pangolinfo-voc-insight-2vkjx2?s=readme)
+
 ![VOC Insight covers social listening and marketplace review platforms](assets/readme-banner-en.png)
 
 **What is Pangolinfo VOC Insight? Is it a language, a tool, or an API?**
